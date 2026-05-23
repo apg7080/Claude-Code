@@ -1,5 +1,3 @@
-'use client';
-
 // hero-blank.tsx — starting scaffold for /build3d and drills.
 // Demonstrates: Rig A lighting (skills/lighting.md), MeshPhysicalMaterial
 // defaults (skills/materials.md), centered subject + studio HDRI
@@ -28,7 +26,7 @@ function Subject() {
 }
 
 export function HeroBlankScene() {
-  const tier = typeof window !== 'undefined' ? detectTier() : 'high';
+  const tier = detectTier();
   const budget = tierBudget[tier];
 
   return (

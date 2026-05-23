@@ -1,6 +1,6 @@
 import { MaterialStudyScene } from '@/scenes/material-study';
 
-export default function MaterialStudyPage() {
+export default function MaterialStudyRoute() {
   return (
     <main className="h-screen w-screen relative">
       <MaterialStudyScene />

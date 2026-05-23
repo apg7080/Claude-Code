@@ -1,6 +1,6 @@
 import { HeroBlankScene } from '@/scenes/hero-blank';
 
-export default function HeroBlankPage() {
+export default function HeroBlankRoute() {
   return (
     <main className="h-screen w-screen relative">
       <HeroBlankScene />

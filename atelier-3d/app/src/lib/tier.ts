@@ -4,8 +4,6 @@
 export type Tier = 'low' | 'mid' | 'high';
 
 export function detectTier(): Tier {
-  if (typeof navigator === 'undefined') return 'high'; // SSR safe default
-
   const ua = navigator.userAgent;
   const isMobile = /Mobi|Android|iPhone|iPad/i.test(ua);
   const cores = navigator.hardwareConcurrency || 4;

@@ -1,6 +1,6 @@
 import { ScrollDemoScene } from '@/scenes/scroll-demo';
 
-export default function ScrollDemoPage() {
+export default function ScrollDemoRoute() {
   return (
     <main className="h-screen w-screen relative">
       <ScrollDemoScene />
@@ -11,9 +11,7 @@ export default function ScrollDemoPage() {
         <p className="mt-3 text-neutral-400 text-sm font-mono">
           3 beats · ScrollControls · explicit progress map
         </p>
-        <p className="mt-12 text-xs text-neutral-600 font-mono">
-          ↓ scroll
-        </p>
+        <p className="mt-12 text-xs text-neutral-600 font-mono">↓ scroll</p>
       </div>
     </main>
   );

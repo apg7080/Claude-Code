@@ -1,5 +1,3 @@
-'use client';
-
 // scroll-demo.tsx — minimal scroll-driven scene to demonstrate the
 // scroll-choreography pattern from skills/scroll-choreography.md.
 // 3 beats: camera dolly + asset rotation tied to scroll progress 0-1.

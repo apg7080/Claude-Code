@@ -1,5 +1,3 @@
-'use client';
-
 // material-study.tsx — scaffold for the daily 30-min material drill.
 // drills/material-study.md walks through the protocol.
 // All material properties are leva-controlled so you can dial in fast.

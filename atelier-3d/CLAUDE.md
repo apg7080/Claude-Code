@@ -109,7 +109,7 @@ relying on it.
 
 ## Stack the human has chosen
 
-- Next.js 15 (app router)
+- Vite + React 18 + React Router (data-router API)
 - React Three Fiber + drei + @react-three/postprocessing
 - Lenis for smooth scroll
 - GSAP + ScrollTrigger for choreography
@@ -119,3 +119,8 @@ relying on it.
 
 When recommending alternatives, recommend within this universe unless there is a
 specific reason to leave it.
+
+The stack was originally scaffolded on Next.js 15 but swapped to Vite after a
+Socket Security supply-chain audit (see `SECURITY-AUDIT.md`). If the human asks
+about adding SSR or file-based routing back, surface that audit before
+recommending a re-introduction of Next.js.

@@ -1,12 +1,12 @@
-import Link from 'next/link';
+import { Link } from 'react-router-dom';
 
 const routes = [
-  { href: '/hero-blank', label: 'Hero — blank canvas', note: 'Starting point for drills.' },
-  { href: '/material-study', label: 'Material study', note: 'Daily 30-min drill scaffold.' },
-  { href: '/scroll-demo', label: 'Scroll demo', note: 'Lenis + scroll-driven scene.' },
+  { to: '/hero-blank', label: 'Hero — blank canvas', note: 'Starting point for drills.' },
+  { to: '/material-study', label: 'Material study', note: 'Daily 30-min drill scaffold.' },
+  { to: '/scroll-demo', label: 'Scroll demo', note: 'Lenis + scroll-driven scene.' },
 ];
 
-export default function Home() {
+export default function HomeRoute() {
   return (
     <main className="min-h-screen flex items-center justify-center p-8">
       <div className="max-w-2xl w-full">
@@ -20,12 +20,12 @@ export default function Home() {
 
         <ul className="space-y-2">
           {routes.map((r) => (
-            <li key={r.href}>
+            <li key={r.to}>
               <Link
-                href={r.href}
+                to={r.to}
                 className="block py-4 px-5 rounded-lg border border-neutral-800 hover:border-neutral-500 transition-colors"
               >
-                <div className="font-mono text-sm text-neutral-500 mb-1">{r.href}</div>
+                <div className="font-mono text-sm text-neutral-500 mb-1">{r.to}</div>
                 <div className="font-medium">{r.label}</div>
                 <div className="text-sm text-neutral-500">{r.note}</div>
               </Link>

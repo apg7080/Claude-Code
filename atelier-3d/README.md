@@ -12,8 +12,9 @@ design instincts in the process, Atelier is structured to do the opposite:
 - **Compounding taste.** Every decision lands in `decisions/` as a structured
   ledger entry. A pattern-detection script surfaces recurring choices and folds
   them back into `skills/` so the system gets sharper over time — and so do you.
-- **Real 3D craft.** Next.js + React Three Fiber + drei + Lenis + GSAP + postprocessing.
-  Custom shaders. You own every line.
+- **Real 3D craft.** Vite + React Three Fiber + drei + Lenis + GSAP + postprocessing.
+  Custom shaders. You own every line. (See `SECURITY-AUDIT.md` for why Vite
+  instead of Next.js.)
 
 ## Repo layout
 
