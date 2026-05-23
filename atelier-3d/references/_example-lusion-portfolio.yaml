@@ -1,0 +1,38 @@
+# Example reference — replace with real sites you study.
+# Keep this file as a format template; create new entries as your-slug.yaml.
+
+title: "Lusion — Studio Site (example, verify before citing)"
+url: https://lusion.co
+captured: 2026-05-23
+tags: [studio, scroll-narrative, particles, depth-stacking, premium]
+
+what_it_does_well:
+  - Parallax depth without gimmickry: 3 planes on different scroll multipliers
+    sell the diorama feel.
+  - Type integrates with the 3D scene (anchored, occluded by foreground geo)
+    rather than floating in DOM overlay.
+  - Loading state is itself a designed moment, not an apology.
+
+what_it_avoids:
+  - Bloom on everything — threshold tuned so only emissive surfaces glow.
+  - Auto-tours; the user owns the scroll throughout.
+
+techniques:
+  - depth_stacking: three parallax planes at scroll multipliers [0.7, 1.0, 1.3]
+  - integrated_type: drei <Html> anchored to 3D with occlusion
+  - scroll_mode: pinned scenes with snap on section boundaries
+  - lighting_rig: single hard key + cool ambient + warm rim
+
+anti_pattern_alternative: |
+  The lazy version puts all type in a z-indexed HTML overlay and fakes
+  parallax with translateY on scroll listeners. Result reads as 2017
+  Apple — smooth but flat. Depth-stacking with integrated type is what
+  separates 2024-era 3D craft from 2017-era parallax.
+
+mobile_handling: |
+  Mobile is a distinct page, not a scaled-down desktop: single-plane,
+  taller layout, scroll-driven reveals instead of pinned scenes.
+
+study_notes: |
+  Worth rebuilding the first hero beat as a drill. Goal: parallax that
+  doesn't read as parallax.

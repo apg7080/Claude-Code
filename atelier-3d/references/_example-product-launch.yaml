@@ -1,0 +1,43 @@
+# Example reference for a product-launch style page.
+# Replace with a real site you study.
+
+title: "Apple Vision Pro launch (example, verify before citing)"
+url: https://www.apple.com/apple-vision-pro/
+captured: 2026-05-23
+tags: [product-launch, scroll-scrub, premium-tech, hardware, big-budget]
+
+what_it_does_well:
+  - Scroll-scrubbed product orbit feels weighty, not floaty — long
+    easing curve on rotation, settle hold between beats.
+  - Materials read as real glass + aluminum, not the AI-generic "iridescent
+    blob."
+  - Type sequencing is conservative: never more than one statement on
+    screen at once, never competes with the product.
+
+what_it_avoids:
+  - Particles or bloom around the product — it stands alone.
+  - Color outside the brand palette.
+  - Scrolljacking — Lenis-style smooth, but never speed-overridden.
+
+techniques:
+  - scroll_scrub: scroll progress 0→1 ↔ camera orbit 0→360deg, eased
+  - material_glass: MeshPhysicalMaterial with transmission 1, ior 1.5,
+    clearcoat 1, thickness 0.8
+  - lighting_rig: studio HDRI + cool key + warm rim (Rig A from
+    skills/lighting.md)
+  - postprocessing: subtle bloom (threshold 1.2, intensity 0.3), no DOF,
+    no chromatic aberration
+
+anti_pattern_alternative: |
+  The cliched product launch is rainbow gradients, particle systems,
+  and a hero text that splits character-by-character on every section.
+  Reads as tech demo, not as a product.
+
+mobile_handling: |
+  Static hero render on mobile below mid-tier; scroll-scrub only on
+  recent iPhones (detected via Pixel ratio and memory). Different
+  art direction for the mobile beats — fewer, tighter.
+
+study_notes: |
+  Lesson: restraint scales. Most "3D product launches" lose because
+  they add. This wins by subtracting.
